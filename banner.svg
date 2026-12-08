@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Kevin Huang - Data Analytics and Data Engineering">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#800000"/>
+      <stop offset="1" stop-color="#3b0a0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#g)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2">
+    <path d="M700 200 L800 140 L900 170 L1000 90 L1100 120"/>
+    <circle cx="800" cy="140" r="6"/><circle cx="900" cy="170" r="6"/>
+    <circle cx="1000" cy="90" r="6"/><circle cx="1100" cy="120" r="6"/>
+  </g>
+  <text x="60" y="115" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Kevin Huang</text>
+  <text x="60" y="165" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#ffffff" fill-opacity="0.9">Data Analytics · Data Engineering · Predictive Modeling</text>
+  <text x="60" y="205" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" fill-opacity="0.7">MS Applied Data Science, University of Chicago</text>
+</svg>
