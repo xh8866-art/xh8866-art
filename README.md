@@ -1,4 +1,4 @@
-![Kevin Huang - Data Analytics, Data Engineering and Predictive Modeling](./banner.svg)
+![Kevin Huang - Data Analytics, Data Engineering and Predictive Modeling](./banner-v2.svg)
 
 ### Data Analytics · Data Engineering · Predictive Modeling | MS Applied Data Science, University of Chicago
 
