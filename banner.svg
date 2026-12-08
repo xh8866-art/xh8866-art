@@ -1,17 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Kevin Huang - Data Analytics and Data Engineering">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Kevin Huang - Data Analytics, Data Engineering, Predictive Modeling. MS Applied Data Science at UChicago.">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#800000"/>
-      <stop offset="1" stop-color="#3b0a0a"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1722"/>
+      <stop offset="0.55" stop-color="#1a1d2e"/>
+      <stop offset="1" stop-color="#4a0f1a"/>
     </linearGradient>
+    <radialGradient id="glowTeal" cx="0.2" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hub" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="0.45" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#27324a"/>
+      <stop offset="1" stop-color="#161d2d"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
   </defs>
-  <rect width="1200" height="260" fill="url(#g)"/>
-  <g fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2">
-    <path d="M700 200 L800 140 L900 170 L1000 90 L1100 120"/>
-    <circle cx="800" cy="140" r="6"/><circle cx="900" cy="170" r="6"/>
-    <circle cx="1000" cy="90" r="6"/><circle cx="1100" cy="120" r="6"/>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#glowTeal)"/>
+
+  <!-- faint grid -->
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <path d="M0 70H1280M0 140H1280M0 210H1280M0 280H1280M0 350H1280"/>
+    <path d="M160 0V420M320 0V420M480 0V420M640 0V420M800 0V420M960 0V420M1120 0V420"/>
   </g>
-  <text x="60" y="115" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Kevin Huang</text>
-  <text x="60" y="165" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#ffffff" fill-opacity="0.9">Data Analytics · Data Engineering · Predictive Modeling</text>
-  <text x="60" y="205" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#ffffff" fill-opacity="0.7">MS Applied Data Science, University of Chicago</text>
+
+  <!-- ===== right: data pipeline illustration ===== -->
+  <g transform="translate(0,0)">
+    <!-- connector lines -->
+    <g fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round">
+      <path d="M1010 130 C1010 170 1040 190 1075 205"/>
+      <path d="M1190 98 C1190 150 1150 180 1120 200"/>
+      <path d="M905 285 C945 270 985 245 1050 225"/>
+      <path d="M1245 235 C1215 238 1165 232 1135 222"/>
+      <path d="M1000 340 C1030 310 1060 270 1085 245"/>
+      <path d="M1165 345 C1155 310 1130 280 1110 250"/>
+    </g>
+    <g fill="#2dd4bf" filter="url(#soft)">
+      <circle cx="1010" cy="130" r="4"/><circle cx="1190" cy="98" r="4"/>
+      <circle cx="905" cy="285" r="4"/><circle cx="1245" cy="235" r="4"/>
+      <circle cx="1000" cy="340" r="4"/><circle cx="1165" cy="345" r="4"/>
+    </g>
+    <!-- travelling dots -->
+    <g fill="#fde68a">
+      <circle cx="1024" cy="173" r="3.2"/><circle cx="1163" cy="171" r="3.2"/>
+      <circle cx="975" cy="255" r="3.2"/><circle cx="1180" cy="236" r="3.2"/>
+      <circle cx="1050" cy="288" r="3.2"/><circle cx="1130" cy="285" r="3.2"/>
+    </g>
+
+    <!-- hub -->
+    <circle cx="1100" cy="225" r="85" fill="url(#halo)"/>
+    <g filter="url(#shadow)">
+      <rect x="1055" y="180" width="90" height="90" rx="22" fill="#1f2937" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="2"/>
+    </g>
+    <circle cx="1100" cy="225" r="30" fill="url(#hub)"/>
+    <text x="1100" y="233" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#3b1d00" letter-spacing="1">ETL</text>
+
+    <!-- node 1: database (top-left) -->
+    <g transform="translate(980,80)" filter="url(#shadow)">
+      <rect width="62" height="62" rx="14" fill="url(#card)" stroke="#2dd4bf" stroke-opacity="0.5"/>
+      <g fill="none" stroke="#5eead4" stroke-width="2.4">
+        <ellipse cx="31" cy="20" rx="14" ry="5.5"/>
+        <path d="M17 20V42C17 45 23 48 31 48S45 45 45 42V20"/>
+        <path d="M17 31C17 34 23 37 31 37S45 34 45 31"/>
+      </g>
+    </g>
+    <!-- node 2: chart (top-right) -->
+    <g transform="translate(1160,50)" filter="url(#shadow)">
+      <rect width="62" height="62" rx="14" fill="url(#card)" stroke="#f59e0b" stroke-opacity="0.5"/>
+      <g fill="#fbbf24">
+        <rect x="15" y="34" width="8" height="14" rx="2"/>
+        <rect x="27" y="24" width="8" height="24" rx="2"/>
+        <rect x="39" y="14" width="8" height="34" rx="2"/>
+      </g>
+    </g>
+    <!-- node 3: table (left) -->
+    <g transform="translate(850,262)" filter="url(#shadow)">
+      <rect width="62" height="62" rx="14" fill="url(#card)" stroke="#2dd4bf" stroke-opacity="0.5"/>
+      <g fill="none" stroke="#5eead4" stroke-width="2.2">
+        <rect x="14" y="16" width="34" height="30" rx="3"/>
+        <path d="M14 26H48M14 36H48M26 16V46"/>
+      </g>
+    </g>
+    <!-- node 4: stream wave (right) -->
+    <g transform="translate(1218,210)" filter="url(#shadow)">
+      <rect width="62" height="62" rx="14" fill="url(#card)" stroke="#f59e0b" stroke-opacity="0.5" transform="translate(-20,0)"/>
+      <path d="M-4 33 L4 33 L9 20 L16 46 L22 26 L26 33 L32 33" transform="translate(-6,0) scale(0.95)" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- node 5: cloud (bottom-left) -->
+    <g transform="translate(970,330)" filter="url(#shadow)">
+      <rect width="62" height="62" rx="14" fill="url(#card)" stroke="#2dd4bf" stroke-opacity="0.5"/>
+      <path d="M20 44H43A9 9 0 0 0 43 26 12 12 0 0 0 20 29 7.5 7.5 0 0 0 20 44Z" fill="none" stroke="#5eead4" stroke-width="2.4" stroke-linejoin="round"/>
+    </g>
+    <!-- node 6: line chart / model (bottom-right) -->
+    <g transform="translate(1135,332)" filter="url(#shadow)">
+      <rect width="62" height="62" rx="14" fill="url(#card)" stroke="#f59e0b" stroke-opacity="0.5"/>
+      <path d="M14 44 L25 32 L34 38 L48 18" fill="none" stroke="#fbbf24" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g fill="#fde68a"><circle cx="25" cy="32" r="3"/><circle cx="34" cy="38" r="3"/><circle cx="48" cy="18" r="3"/></g>
+    </g>
+
+    <!-- sparkles -->
+    <g fill="#fde68a" fill-opacity="0.8">
+      <path d="M940 60 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/>
+      <path d="M1250 160 l1.6 5 5 1.6 -5 1.6 -1.6 5 -1.6 -5 -5 -1.6 5 -1.6z"/>
+      <path d="M900 190 l1.4 4 4 1.4 -4 1.4 -1.4 4 -1.4 -4 -4 -1.4 4 -1.4z"/>
+    </g>
+  </g>
+
+  <!-- ===== left: text ===== -->
+  <text x="72" y="92" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#5eead4" letter-spacing="3.4">DATA ANALYTICS  ·  DATA ENGINEERING  ·  MODELING</text>
+
+  <text x="70" y="188" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#f8fafc" letter-spacing="-1">Kevin Huang</text>
+
+  <text x="72" y="238" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#aab4c5">I turn messy data into <tspan fill="#fbbf24" font-weight="700">decisions</tspan> people can act on.</text>
+
+  <!-- pills -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="17" fill="#99f6e4" text-anchor="middle">
+    <rect x="72" y="266" width="132" height="38" rx="19" fill="#0f2a2f" stroke="#2dd4bf" stroke-opacity="0.7"/>
+    <text x="138" y="291">SQL · Python</text>
+    <rect x="216" y="266" width="170" height="38" rx="19" fill="#0f2a2f" stroke="#2dd4bf" stroke-opacity="0.7"/>
+    <text x="301" y="291">Spark Streaming</text>
+    <rect x="398" y="266" width="150" height="38" rx="19" fill="#0f2a2f" stroke="#2dd4bf" stroke-opacity="0.7"/>
+    <text x="473" y="291">GCP · Snowflake</text>
+    <rect x="560" y="266" width="152" height="38" rx="19" fill="#0f2a2f" stroke="#2dd4bf" stroke-opacity="0.7"/>
+    <text x="636" y="291">Dashboards</text>
+  </g>
+
+  <line x1="72" y1="338" x2="760" y2="338" stroke="#ffffff" stroke-opacity="0.18"/>
+  <text x="72" y="372" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#8b95a7" letter-spacing="2.4">MS APPLIED DATA SCIENCE @ UCHICAGO   ·   BS INFORMATION SCIENCE, CORNELL</text>
 </svg>
