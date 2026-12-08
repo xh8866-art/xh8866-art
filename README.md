@@ -23,7 +23,7 @@ I'm an **MS student in Applied Data Science at the University of Chicago** (2-ye
 
 **85%+ accuracy on 100+ real applicants** — at DreamMatch, I built a weighted-scoring admissions model with SQL, pandas and Jupyter, fed by a bronze-silver-gold pipeline. It matched actual outcomes, for example 17 predicted acceptances out of 20 applications, which was the actual total. I also added a simulator that shows how higher scores or more activities change the predicted result.
 
-**1.75M H-1B records ingested, 12.6K live job events streamed** — owned ingestion and the streaming job for a four-person GCP data engineering project (details below).
+**1.75M H-1B records ingested, 12.6K job-posting events streamed** — owned ingestion and the streaming job for a four-person GCP data engineering project (details below).
 
 **Test AUC 0.775 on cart abandonment** — owned the interpretation and recommendations for a five-person logistic regression project (details below).
 
@@ -76,7 +76,7 @@ I'm an **MS student in Applied Data Science at the University of Chicago** (2-ye
 
 ## Selected work
 
-**[Who Sponsors? — live H-1B sponsorship intelligence](https://github.com/haokang-uchicago/who-sponsors-h1b)** — Cloud-Native Data Engineering final project (team of 4). The pipeline answers one question for international job seekers: which open roles right now are at employers that have actually sponsored H-1B, at what wage level, and with what approval record. Batch data from DOL, USCIS and OFLC (1.75M records) lands in a GCS lakehouse and flows through Databricks into Snowflake and Cloud SQL, with a Streamlit app and an MCP server on top.
+**[Who Sponsors? — H-1B sponsorship intelligence](https://github.com/haokang-uchicago/who-sponsors-h1b)** — Cloud-Native Data Engineering final project (team of 4). The pipeline answers one question for international job seekers: which open roles right now are at employers that have actually sponsored H-1B, at what wage level, and with what approval record. Batch data from DOL, USCIS and OFLC (1.75M records) lands in a GCS lakehouse and flows through Databricks into Snowflake and Cloud SQL, with a Streamlit app and an MCP server on top.
 - **My part:** I owned **ingestion**, which includes the downloaders and the job-board poller, and the **Spark Structured Streaming job** on Databricks. The job turns 15-minute job-board snapshots for 55 employers into 12.6K OPENED / CLOSED / CHANGED events, with replayable, duplicate-free output. Downstream Snowflake loads reconciled exactly.
 - **Also shipped:** the Cloud SQL `job_posting` upsert from the streaming state table, and a notebook that traces three employers (Stripe, Databricks, Cognizant) through the pipeline's first stage.
 
